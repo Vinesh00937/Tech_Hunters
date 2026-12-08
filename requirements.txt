@@ -1,0 +1,6 @@
+streamlit>=1.40
+PyJWT>=2.10
+bcrypt>=4.3
+pandas>=2.2
+plotly>=5.24
+pytest>=8.3
